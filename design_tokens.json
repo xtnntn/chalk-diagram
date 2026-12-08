@@ -74,7 +74,7 @@
     "connector_weight_split": "Use fat slate block_arrow (or thick 2.2-2.8px focal arcs) for macro stage handoffs and crisp 1.3-1.5px ink arrows for fine signal wiring; avoid >350px perimeter wires."
   },
   "typography": {
-    "label_font": "\"Comic Sans MS\", \"Chalkboard SE\", \"Arial Rounded MT Bold\", \"Hiragino Maru Gothic ProN\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+    "label_font": "\"Comic Sans MS\", \"Chalkboard SE\", \"Arial Rounded MT Bold\", \"Yuanti SC\", \"PingFang SC\", \"Hiragino Sans GB\", \"Noto Sans CJK SC\", \"Microsoft YaHei\", sans-serif",
     "math_font": "\"STIXGeneral\", \"Times New Roman\", Georgia, serif",
     "diagram_title_size": 21.0,
     "section_title_size": 15.5,

@@ -107,7 +107,7 @@ def svg_header(width: int, height: int, extra_defs: str = "", border: bool = Tru
      width="{width}" height="{height}" viewBox="0 0 {width} {height}">
   <defs>
     <style>
-      .ui {{ font-family: "Comic Sans MS", "Chalkboard SE", "Arial Rounded MT Bold", "Hiragino Maru Gothic ProN", "PingFang SC", "Noto Sans CJK SC", sans-serif; }}
+      .ui {{ font-family: "Comic Sans MS", "Chalkboard SE", "Arial Rounded MT Bold", "Yuanti SC", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }}
       .math {{ font-family: "STIXGeneral", "Times New Roman", Georgia, serif; font-style: italic; font-weight: 700; }}
       .math-rm {{ font-family: "STIXGeneral", "Times New Roman", Georgia, serif; font-style: normal; font-weight: 600; }}
     </style>
