@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1180" height="540" viewBox="0 0 1180 540">
+  <defs>
+    <style>
+      .ui { font-family: "Comic Sans MS", "Chalkboard SE", "Arial Rounded MT Bold", "Hiragino Maru Gothic ProN", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .math { font-family: "STIXGeneral", "Times New Roman", Georgia, serif; font-style: italic; font-weight: 700; }
+      .math-rm { font-family: "STIXGeneral", "Times New Roman", Georgia, serif; font-style: normal; font-weight: 600; }
+    </style>
+
+    <pattern id="hatchYellow" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#FEF3C7"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#D9A338" stroke-width="2.2"/>
+    </pattern>
+
+    <pattern id="hatchYellowSoft" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#FEF9E7"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#E5B94E" stroke-width="1.5"/>
+    </pattern>
+
+    <pattern id="hatchGraySoft" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#F9FAFB"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#CBD5E1" stroke-width="1.5"/>
+    </pattern>
+
+    <pattern id="hatchPeachSoft" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#FFF7ED"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#F59E0B" stroke-width="1.4"/>
+    </pattern>
+
+    <linearGradient id="pillPurple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DDD6FE"/>
+      <stop offset="100%" stop-color="#8B72E8"/>
+    </linearGradient>
+
+    <linearGradient id="pillMint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D1FAE5"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+
+    <linearGradient id="pillSage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCFCE7"/>
+      <stop offset="100%" stop-color="#86EFAC"/>
+    </linearGradient>
+
+    <linearGradient id="pillSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+
+    <linearGradient id="pillPeach" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFEDD5"/>
+      <stop offset="100%" stop-color="#FDBA74"/>
+    </linearGradient>
+
+    <linearGradient id="pillGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FCD34D"/>
+    </linearGradient>
+
+    <filter id="softLift" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#111827"/>
+    </marker>
+    <marker id="arrPurp" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#4C1D95"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#065F46"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#991B1B"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1E40AF"/>
+    </marker>
+    <marker id="arrGray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#64748B"/>
+    </marker>
+    
+  </defs>
+
+  <rect x="0" y="0" width="1180" height="540" fill="#FFFFFF"/>
+  <rect x="10" y="10" width="1160" height="520" fill="none" stroke="#111827" stroke-width="1.5"/>
+
+  <!-- ================= PANEL (a): RETRIEVAL-AUGMENTED GENERATION (LEFT) ================= -->
+  <rect x="24" y="24" width="718" height="492" rx="10" fill="none" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <g><circle cx="712" cy="54" r="20" fill="#FFFFFF" stroke="#111827" stroke-width="1.7"/><text x="712" y="61" text-anchor="middle" class="ui" font-size="22" font-weight="700" fill="#111827">a</text></g>
+  <text x="356" y="58" text-anchor="middle" class="ui" font-size="18.5" font-weight="700" fill="#111827">Retrieval-Augmented Generation (RAG)</text>
+
+  <!-- Left: User Query Bubble -> Query Encoder -> Dense Vector -->
+  <path d="M 58,94 H 208 Q 220,94 220,106 V 156 Q 220,168 208,168 H 90 L 66,184 L 74,168 H 58 Q 46,168 46,156 V 106 Q 46,94 58,94 Z" fill="#FEF5E7" stroke="#111827" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="133" y="123" text-anchor="middle" class="ui" font-size="13" font-weight="700" fill="#111827">User Query <tspan class="math" font-size="13.5">q</tspan></text>
+  <text x="133" y="145" text-anchor="middle" class="ui" font-size="11" fill="#4B5563">"Latest Q4 policy?"</text>
+
+  <line x1="133" y1="186" x2="133" y2="218" stroke="#111827" stroke-width="1.4" marker-end="url(#arrBlk)"/>
+
+  <rect x="46" y="222" width="174" height="44" rx="10" fill="#FCE8A6" stroke="#111827" stroke-width="1.4"/>
+  <text x="133" y="249" text-anchor="middle" class="ui" font-size="13.5" font-weight="700" fill="#111827">Query Encoder <tspan class="math" font-size="13.5">E</tspan><tspan baseline-shift="sub" font-size="9.5" class="math-rm">q</tspan></text>
+
+  <line x1="133" y1="266" x2="133" y2="296" stroke="#111827" stroke-width="1.3" marker-end="url(#arrBlk)"/>
+  <g>
+<polygon points="84,306 90,301 112,301 106,306" fill="#d7e6fc" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="84" y="306" width="22" height="18" fill="#C6DCFA" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="106,306 112,301 134,301 128,306" fill="#c2e9b6" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="106" y="306" width="22" height="18" fill="#A8DF96" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="128,306 134,301 156,301 150,306" fill="#fdefc1" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="128" y="306" width="22" height="18" fill="#FCE8A6" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="150,306 156,301 178,301 172,306" fill="#c1b8dd" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="150" y="306" width="22" height="18" fill="#A799CE" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="172,306 178,301 178,319 172,324" fill="#8c81ad" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+</g>
+  <text x="133" y="344" text-anchor="middle" class="ui" font-size="12" font-weight="700" fill="#374151">Dense Query <tspan class="math" font-size="12.5">v</tspan><tspan baseline-shift="sub" font-size="9" class="math-rm">q</tspan></text>
+
+  <!-- Center: Vector Index + Top-k Retrieved Docs -->
+  <line x1="184" y1="314" x2="254" y2="314" stroke="#111827" stroke-width="1.5" marker-end="url(#arrBlk)"/>
+  <text x="220" y="304" text-anchor="middle" class="ui" font-size="10.5" font-weight="700" fill="#4B5563">MIPS</text>
+
+  <g><rect x="258" y="176" width="198" height="224" rx="14" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.5"/><path d="M 258,190 Q 258,176 272,176 H 442 Q 456,176 456,190 V 210 H 258 Z" fill="#C6DCFA" stroke="#1E40AF" stroke-width="1.4" stroke-linejoin="round"/><text x="357.0" y="198.44" text-anchor="middle" class="ui" font-size="13.5" font-weight="700" fill="#1E3A8A">Non-Parametric Index</text></g>
+
+  <rect x="274" y="224" width="166" height="32" rx="8" fill="#FEF5E7" stroke="#991B1B" stroke-width="1.2"/>
+  <text x="357" y="244" text-anchor="middle" class="ui" font-size="11.5" font-weight="700" fill="#991B1B">Doc 1 · sim 0.91</text>
+
+  <rect x="274" y="264" width="166" height="32" rx="8" fill="#ECFDF5" stroke="#047857" stroke-width="1.1"/>
+  <text x="357" y="284" text-anchor="middle" class="ui" font-size="11.5" font-weight="700" fill="#065F46">Doc 2 · sim 0.86</text>
+
+  <rect x="274" y="304" width="166" height="32" rx="8" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.1"/>
+  <text x="357" y="324" text-anchor="middle" class="ui" font-size="11.5" fill="#4B5563">Doc k · sim 0.79</text>
+
+  <text x="357" y="362" text-anchor="middle" class="ui" font-size="11" font-weight="700" fill="#1E40AF">Hot-swappable Corpus</text>
+  <text x="357" y="380" text-anchor="middle" class="ui" font-size="10.5" fill="#6B7280">No LLM retraining needed</text>
+
+  <!-- Right: Context Assembly -> Generator -> Grounded Answer -->
+  <line x1="458" y1="276" x2="500" y2="276" stroke="#065F46" stroke-width="1.6" marker-end="url(#arrGreen)"/>
+  <text x="479" y="266" text-anchor="middle" class="ui" font-size="10.5" font-weight="700" fill="#065F46">top-k</text>
+
+  <!-- Bypass query straight to Generator -->
+  <path d="M 220 130 H 610 V 188" fill="none" stroke="#6B7280" stroke-width="1.3" stroke-dasharray="5,3" marker-end="url(#arrBlk)"/>
+  <rect x="372" y="118" width="124" height="22" rx="6" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+  <text x="434" y="133" text-anchor="middle" class="ui" font-size="10.5" font-weight="700" fill="#4B5563">Original Query q</text>
+
+  <g><rect x="504" y="192" width="212" height="188" rx="14" fill="#FFFFFF" stroke="#5B21B6" stroke-width="1.5"/><path d="M 504,206 Q 504,192 518,192 H 702 Q 716,192 716,206 V 226 H 504 Z" fill="#A799CE" stroke="#5B21B6" stroke-width="1.4" stroke-linejoin="round"/><text x="610.0" y="214.44" text-anchor="middle" class="ui" font-size="14.0" font-weight="700" fill="#111827">Generator LLM</text></g>
+  <rect x="520" y="238" width="180" height="34" rx="8" fill="#EFEFEF" stroke="#111827" stroke-width="1.1"/>
+  <text x="610" y="259" text-anchor="middle" class="ui" font-size="11.5" font-weight="700" fill="#111827">Context: [q ; d<tspan baseline-shift="sub" font-size="8.5">1</tspan> ... d<tspan baseline-shift="sub" font-size="8.5">k</tspan>]</text>
+
+  <line x1="610" y1="274" x2="610" y2="298" stroke="#111827" stroke-width="1.3" marker-end="url(#arrBlk)"/>
+  <rect x="520" y="302" width="180" height="30" rx="8" fill="#A8DF96" stroke="#065F46" stroke-width="1.2"/>
+  <text x="610" y="321" text-anchor="middle" class="ui" font-size="12" font-weight="700" fill="#064E3B">Grounded Answer</text>
+  <text x="610" y="358" text-anchor="middle" class="ui" font-size="10.5" fill="#4B5563">With source citations</text>
+
+  <!-- Bottom Takeaway Bar inside (a) -->
+  <g>
+<rect x="46" y="424" width="670" height="74" rx="12" fill="#FEF5E7" stroke="#111827" stroke-width="1.3"/>
+<text x="381.0" y="448" text-anchor="middle" class="ui" font-size="13.0" font-weight="700" fill="#991B1B">Core Separation: Reasoning (Weights) vs. Knowledge (External Index)</text>
+<text x="381.0" y="470" text-anchor="middle" class="ui" font-size="11.5" fill="#374151">Updating facts only requires re-indexing documents — zero gradient updates to the generator.</text>
+</g>
+
+
+  <!-- ================= PANEL (b): MEMORY TRADE-OFF COMPARISON (RIGHT) ================= -->
+  <rect x="764" y="24" width="392" height="492" rx="10" fill="none" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <g><circle cx="1126" cy="54" r="20" fill="#FFFFFF" stroke="#111827" stroke-width="1.7"/><text x="1126" y="61" text-anchor="middle" class="ui" font-size="22" font-weight="700" fill="#111827">b</text></g>
+  <text x="938" y="58" text-anchor="middle" class="ui" font-size="18.5" font-weight="700" fill="#111827">Memory Trade-offs</text>
+
+  <!-- Card 1: Parametric Only -->
+  <g><rect x="788" y="92" width="344" height="150" rx="14" fill="#FFFFFF" stroke="#9A3412" stroke-width="1.5"/><path d="M 788,106 Q 788,92 802,92 H 1118 Q 1132,92 1132,106 V 126 H 788 Z" fill="#F9C89B" stroke="#9A3412" stroke-width="1.4" stroke-linejoin="round"/><text x="960.0" y="114.44" text-anchor="middle" class="ui" font-size="14.0" font-weight="700" fill="#7C2D12">Parametric-Only LLM</text></g>
+  <text x="810" y="150" class="ui" font-size="12.5" fill="#111827">Knowledge Update</text>
+  <rect x="962" y="136" width="150" height="20" rx="6" fill="url(#hatchYellowSoft)" stroke="#991B1B" stroke-width="1.1"/>
+  <rect x="966" y="138.5" width="142" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.78"/>
+  <text x="1037" y="150" text-anchor="middle" class="ui" font-size="10.5" font-weight="700" fill="#991B1B">Retrain / Fine-tune</text>
+
+  <text x="810" y="184" class="ui" font-size="12.5" fill="#111827">Provenance</text>
+  <rect x="962" y="170" width="150" height="20" rx="6" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1"/>
+  <text x="1037" y="184" text-anchor="middle" class="ui" font-size="10.5" fill="#4B5563">Opaque weights</text>
+
+  <text x="810" y="218" class="ui" font-size="12.5" fill="#111827">Inference Latency</text>
+  <rect x="962" y="204" width="150" height="20" rx="6" fill="#ECFDF5" stroke="#047857" stroke-width="1"/>
+  <text x="1037" y="218" text-anchor="middle" class="ui" font-size="10.5" font-weight="700" fill="#065F46">Single pass (Low)</text>
+
+  <!-- Card 2: Hybrid RAG -->
+  <g><rect x="788" y="260" width="344" height="150" rx="14" fill="#FFFFFF" stroke="#065F46" stroke-width="1.5"/><path d="M 788,274 Q 788,260 802,260 H 1118 Q 1132,260 1132,274 V 294 H 788 Z" fill="url(#pillMint)" stroke="#065F46" stroke-width="1.4" stroke-linejoin="round"/><text x="960.0" y="282.44" text-anchor="middle" class="ui" font-size="14.0" font-weight="700" fill="#064E3B">Hybrid RAG (Parametric + Index)</text></g>
+  <text x="810" y="318" class="ui" font-size="12.5" fill="#111827">Knowledge Update</text>
+  <rect x="962" y="304" width="150" height="20" rx="6" fill="#A8DF96" stroke="#065F46" stroke-width="1.1"/>
+  <text x="1037" y="318" text-anchor="middle" class="ui" font-size="10.5" font-weight="700" fill="#064E3B">Instant index swap</text>
+
+  <text x="810" y="352" class="ui" font-size="12.5" fill="#111827">Provenance</text>
+  <rect x="962" y="338" width="150" height="20" rx="6" fill="#C6DCFA" stroke="#1E40AF" stroke-width="1.1"/>
+  <text x="1037" y="352" text-anchor="middle" class="ui" font-size="10.5" font-weight="700" fill="#1E3A8A">Explicit doc citations</text>
+
+  <text x="810" y="386" class="ui" font-size="12.5" fill="#111827">Failure Mode</text>
+  <rect x="962" y="372" width="150" height="20" rx="6" fill="#FCE8A6" stroke="#B45309" stroke-width="1.1"/>
+  <text x="1037" y="386" text-anchor="middle" class="ui" font-size="10.5" font-weight="700" fill="#92400E">Retrieval recall bound</text>
+
+  <!-- Bottom Summary Pill inside (b) -->
+  <g><rect x="808" y="434" width="304" height="42" rx="14" fill="url(#pillPurple)" stroke="#5B21B6" stroke-width="1.1"/><text x="960.0" y="461.72" text-anchor="middle" class="ui" font-size="15.5" font-weight="700" fill="#111827">Fresh Facts · Auditable Citations</text></g>
+  <text x="960" y="498" text-anchor="middle" class="ui" font-size="11.5" fill="#4B5563">Lewis et al. (NeurIPS 2020) · Classic Architecture</text>
+</svg>

@@ -1,0 +1,109 @@
+{
+  "name": "chalk-diagram",
+  "version": "3.0.0",
+  "style": "Editorial Hand-Crafted Pastel Technical Diagram (Publication-Grade Tactile Minimalism)",
+  "design_principle": "Two co-equal invariants: (1) Layout is invented fresh from the subject's intrinsic structure; (2) Visual craft obeys White-Interior Restraint, 3-Tier Focal Hierarchy, Multi-Silhouette Diversity, and Show-Don't-Tell Data Artifacts.",
+  "canvas": {
+    "background": "#FFFFFF",
+    "outer_border_color": "#111827",
+    "outer_border_width": 1.5,
+    "outer_border_inset": 10,
+    "zone_dash_color": "#9CA3AF",
+    "zone_dash_width": 1.5,
+    "zone_dash_array": "6,4",
+    "min_whitespace_ratio": 0.30,
+    "white_interior_ratio_target": 0.65
+  },
+  "strokes": {
+    "primary_ink": "#111827",
+    "stroke_discipline": "Keep primary structural shape strokes uniformly #111827 dark charcoal ink. Reserve colored strokes strictly for focal highlights, active attention paths, or crimson alerts — never give every box a different colored outline.",
+    "shape_stroke_width": 1.4,
+    "connector_stroke_width": 1.5,
+    "emphasis_stroke_width": 2.2,
+    "subtle_stroke_width": 1.2,
+    "boundary_color": "#4C1D95",
+    "boundary_dash": "7,5",
+    "zoom_cone_color": "#4C1D95",
+    "zoom_cone_dash": "6,4"
+  },
+  "palette": {
+    "ink": "#111827",
+    "muted_text": "#4B5563",
+    "butter_yellow": "#FCE8A6",
+    "soft_cream": "#FEF5E7",
+    "soft_lavender": "#A799CE",
+    "soft_mint": "#9AD5C5",
+    "soft_sage": "#A8DF96",
+    "soft_peach": "#F9C89B",
+    "sky_blue": "#C6DCFA",
+    "warm_gray": "#EFEFEF",
+    "block_arrow_gray": "#64748B",
+    "crimson_highlight": "#991B1B",
+    "forest_accent": "#065F46",
+    "navy_accent": "#1E3A8A",
+    "amber_accent": "#92400E",
+    "purple_accent": "#4C1D95",
+    "hero_gradients": {
+      "pillMint": ["#D1FAE5", "#6EE7B7"],
+      "pillSage": ["#DCFCE7", "#86EFAC"],
+      "pillPurple": ["#DDD6FE", "#8B72E8"],
+      "pillSky": ["#E0F2FE", "#93C5FD"],
+      "pillPeach": ["#FFEDD5", "#FDBA74"],
+      "pillGold": ["#FEF9C3", "#FCD34D"]
+    },
+    "cube_colors": ["#D1D5DB", "#FEF0C7", "#9E95C9", "#A8DF96", "#C6DCFA", "#F9C89B", "#D97724"]
+  },
+  "palette_roles": {
+    "discipline": "Keep 60-70% of card interiors pure #FFFFFF white so 3-5 pastel hues + 1-2 jewel-like data/hero accents pop with unmistakable figure-ground contrast.",
+    "butter_yellow": "Primary inputs, entry points, focal concepts, or core specifications",
+    "sky_blue": "Active runtime, execution engines, data stores, or technical processing",
+    "soft_mint_and_sage": "Verified outputs, healthy/converged states, target outcomes, or main success paths",
+    "soft_lavender": "Control, orchestration, routing, policy/gate layers, or static schemas",
+    "soft_peach": "High-attention core operators, active transformations, bottlenecks, or contrasting alternatives",
+    "warm_gray": "Neutral infrastructure, containers, structural glue, or secondary context",
+    "soft_cream_and_crimson": "Focal row highlights, key deltas, alerts, exclusions, error/retry paths, and formula pills",
+    "hero_pill_gradient": "Strictly reserved for 1-3 climax / final output focal pills per diagram — never applied to every node",
+    "soft_diagonal_hatch": "Masked, optional, external/untrusted, deprecated, or filtered elements (always render a translucent white scrim behind text)"
+  },
+  "visual_hierarchy": {
+    "tier_1_hero_anchors": "1-2 unmistakable visual hooks per diagram (e.g., matrix_heatmap, blended_vector, hero_pill climax, crimson top-1 readout, or high-contrast visual contrast card) that capture the eye in <0.5s.",
+    "tier_2_structural_carriers": "Directional shapes (trapezoid, header_card, white_card, cylinder, diamond, circle_op) connected by short fat block_arrow macro transfers or weighted curved_arrow arcs.",
+    "tier_3_quiet_context": "Clean #FFFFFF interiors, crisp #111827 ink lines (1.3-1.5px), restrained dashed zones with short labels, and scholarly .math serif annotations.",
+    "silhouette_diversity": "Combine at least 3-4 distinct geometric silhouettes per diagram; never let plain rounded rectangles exceed ~60% of visual elements.",
+    "show_dont_tell": "Encode quantitative or structural mechanisms visually (token_strip, cube_row, blended_vector, matrix_heatmap, bar_chart_card, data_table_card) instead of writing multi-line explanatory sentences inside colored boxes.",
+    "connector_weight_split": "Use fat slate block_arrow (or thick 2.2-2.8px focal arcs) for macro stage handoffs and crisp 1.3-1.5px ink arrows for fine signal wiring; avoid >350px perimeter wires."
+  },
+  "typography": {
+    "label_font": "\"Comic Sans MS\", \"Chalkboard SE\", \"Arial Rounded MT Bold\", \"Hiragino Maru Gothic ProN\", \"PingFang SC\", \"Noto Sans CJK SC\", sans-serif",
+    "math_font": "\"STIXGeneral\", \"Times New Roman\", Georgia, serif",
+    "diagram_title_size": 21.0,
+    "section_title_size": 15.5,
+    "node_title_size": 13.5,
+    "node_subtitle_size": 10.5,
+    "edge_label_size": 10.5,
+    "math_size": 15.0,
+    "math_rule": "Always render variables, tensors, and formulas in .math/.math-rm serif with SVG <tspan baseline-shift> — never mix Unicode subscripts (x₁, αⱼ) into plain sans-serif body text."
+  },
+  "composition_guidelines": {
+    "focal_node_budget": "6-14 primary nodes (up to ~18 for dense architectures); abstract away peripheral implementation noise",
+    "words_per_label": "1-4 crisp words per title (+ optional <=6-word micro-subtitle); never pack explanatory paragraphs into colored boxes",
+    "canvas_aspect_guidance": {
+      "cycle_or_hub_spoke": "Balanced / near-square (e.g., 980x880 to 1080x940)",
+      "layered_stack_or_tree": "Portrait / tall (e.g., 860x980 to 960x1080)",
+      "pipeline_or_swimlane": "Wide landscape (e.g., 1200x660 to 1320x740)",
+      "split_plane_or_dual_scale": "Balanced landscape (e.g., 1160x760 to 1260x820)"
+    }
+  },
+  "anti_patterns": [
+    "Rounded-rectangle monoculture (Box Fatigue) where >70% of shapes are identical flat rectangles",
+    "Pastel patchwork soup: filling every box edge-to-edge with medium pastel AND painting borders in 5-6 dark hues with zero white-interior contrast",
+    "PowerPoint bullet syndrome: writing 2-4 line explanatory prose sentences inside boxes instead of showing visual artifacts (heatmaps, vectors, token strips, bar charts, tables)",
+    "Long snaking perimeter wires (>350px) instead of spatial proximity, zoom cones, or short fat block_arrow stage handoffs",
+    "Copying an example's layout skeleton instead of deriving topology from the subject",
+    "Forcing (a)/(b) sub-panels, stage pills, or speech bubbles onto unrelated domains",
+    "Dark corporate chrome, heavy drop shadows, neon glows, or glossy gradients on every ordinary box",
+    "Mixing Unicode subscripts (x₁, αⱼ) or raw ASCII underscores (W_O, d_k) instead of .math serif SVG tspan",
+    "Arrows crossing over text labels or slicing accidentally through unrelated nodes",
+    "Raster screenshots instead of native SVG compiled to vector PDF + PNG via rsvg-convert"
+  ]
+}

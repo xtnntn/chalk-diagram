@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1240" height="824" viewBox="0 0 1240 824">
+  <defs>
+    <style>
+      .ui { font-family: "Comic Sans MS", "Chalkboard SE", "Arial Rounded MT Bold", "Hiragino Maru Gothic ProN", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .math { font-family: "STIXGeneral", "Times New Roman", Georgia, serif; font-style: italic; font-weight: 700; }
+      .math-rm { font-family: "STIXGeneral", "Times New Roman", Georgia, serif; font-style: normal; font-weight: 600; }
+    </style>
+
+    <pattern id="hatchYellow" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#FEF3C7"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#D9A338" stroke-width="2.2"/>
+    </pattern>
+
+    <pattern id="hatchYellowSoft" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#FEF9E7"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#E5B94E" stroke-width="1.5"/>
+    </pattern>
+
+    <pattern id="hatchGraySoft" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#F9FAFB"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#CBD5E1" stroke-width="1.5"/>
+    </pattern>
+
+    <pattern id="hatchPeachSoft" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#FFF7ED"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#F59E0B" stroke-width="1.4"/>
+    </pattern>
+
+    <linearGradient id="pillPurple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DDD6FE"/>
+      <stop offset="100%" stop-color="#8B72E8"/>
+    </linearGradient>
+
+    <linearGradient id="pillMint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D1FAE5"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+
+    <linearGradient id="pillSage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCFCE7"/>
+      <stop offset="100%" stop-color="#86EFAC"/>
+    </linearGradient>
+
+    <linearGradient id="pillSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+
+    <linearGradient id="pillPeach" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFEDD5"/>
+      <stop offset="100%" stop-color="#FDBA74"/>
+    </linearGradient>
+
+    <linearGradient id="pillGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="100%" stop-color="#FCD34D"/>
+    </linearGradient>
+
+    <filter id="softLift" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#111827"/>
+    </marker>
+    <marker id="arrPurp" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#4C1D95"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#065F46"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#991B1B"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1E40AF"/>
+    </marker>
+    <marker id="arrGray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#64748B"/>
+    </marker>
+    
+  </defs>
+
+  <rect x="0" y="0" width="1240" height="824" fill="#FFFFFF"/>
+  <rect x="10" y="10" width="1220" height="804" fill="none" stroke="#111827" stroke-width="1.5"/>
+
+  <!-- ================= HEADER + SCHOLARLY FORMULA PILL ================= -->
+  <g>
+<text x="34" y="42" class="ui" font-size="21" font-weight="700" fill="#111827">Transformer Encoder–Decoder Architecture</text>
+<text x="34" y="64" class="ui" font-size="12.5" fill="#4B5563">Parallel bidirectional source encoding + causal autoregressive decoding (Vaswani et al., 2017)</text>
+</g>
+
+  <g>
+  <rect x="786.0" y="21.1" width="420.0" height="40.0" rx="11" fill="#FEF5E7" stroke="#111827" stroke-width="1.25"/>
+  <text x="996.0" y="46.0" text-anchor="middle" class="math" font-size="14.5" fill="#111827">Attn(Q, K, V) = softmax(QK<tspan baseline-shift="super" font-size="10">⊤</tspan> / √d<tspan baseline-shift="sub" font-size="10" class="math-rm">k</tspan> + M) V</text>
+</g>
+
+
+  <!-- ================= LEFT TOWER: ENCODER × N (cx = 194) ================= -->
+  <g>
+<polygon points="144,212 150,207 170,207 164,212" fill="#c2e9b6" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="144" y="212" width="20" height="17" fill="#A8DF96" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="164,212 170,207 190,207 184,212" fill="#d7e6fc" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="164" y="212" width="20" height="17" fill="#C6DCFA" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="184,212 190,207 210,207 204,212" fill="#fdefc1" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="184" y="212" width="20" height="17" fill="#FCE8A6" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="204,212 210,207 230,207 224,212" fill="#c1b8dd" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="204" y="212" width="20" height="17" fill="#A799CE" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="224,212 230,207 250,207 244,212" fill="#fbd8b9" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="224" y="212" width="20" height="17" fill="#F9C89B" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="244,212 250,207 250,224 244,229" fill="#d1a882" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+</g>
+  <g>
+  <text x="194.0" y="194.0" text-anchor="middle" class="math" font-size="14.5" fill="#065F46">H<tspan baseline-shift="sub" font-size="10" class="math-rm">enc</tspan></text>
+</g>
+  <text x="194" y="246" text-anchor="middle" class="ui" font-size="11" font-weight="700" fill="#065F46">Source Memory</text>
+  <polygon points="194,258 204.0,268 199.0,268 199.0,282 189.0,282 189.0,268 184.0,268" fill="#64748B" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+
+  <!-- Pure White Encoder Card -->
+  <g>
+  <rect x="34" y="286" width="300" height="342" rx="14" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+</g>
+  <g><circle cx="62" cy="312" r="13" fill="#A799CE" stroke="#111827" stroke-width="1.4"/><text x="62" y="316.3" text-anchor="middle" class="ui" font-size="12" font-weight="700" fill="#111827">E</text></g>
+  <text x="86" y="317" class="ui" font-size="14.5" font-weight="700" fill="#111827">Encoder Stack</text>
+  <text x="316" y="317" text-anchor="end" class="ui" font-size="12" font-weight="700" fill="#4B5563">× N</text>
+
+  <!-- Encoder internals (centered on enc_cx = 194) -->
+  <g>
+  <rect x="82" y="340" width="224" height="34" rx="8" fill="#EFEFEF" stroke="#111827" stroke-width="1.4"/>
+  <text x="194.0" y="361.4" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#111827">Add &amp; LayerNorm</text>
+</g>
+  <g>
+  <line x1="194.0" y1="396.0" x2="194.0" y2="377.0" stroke="#111827" stroke-width="1.35" marker-end="url(#arrBlk)"/>
+</g>
+  <g>
+  <rect x="82" y="398" width="224" height="46" rx="9" fill="#C6DCFA" stroke="#111827" stroke-width="1.4"/>
+  <text x="194.0" y="418.1" text-anchor="middle" class="ui" font-size="13" font-weight="700" fill="#111827">Position-wise FFN</text>
+<text x="194.0" y="433.5" text-anchor="middle" class="ui" font-size="10" fill="#374151">d → 4d → d (ReLU / GELU)</text>
+</g>
+  <g>
+  <line x1="194.0" y1="474.0" x2="194.0" y2="447.0" stroke="#111827" stroke-width="1.35" marker-end="url(#arrBlk)"/>
+</g>
+
+  <!-- Residual skip 1 (Encoder FFN) -->
+  <g>
+  <path d="M 194.0,464.0 L 64.0,464.0 Q 58.0,464.0 58.0,458.0 L 58.0,363.0 Q 58.0,357.0 64.0,357.0 L 79.0,357.0" fill="none" stroke="#6B7280" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="5,3" marker-end="url(#arrGray)"/>
+</g>
+
+  <g>
+  <rect x="82" y="476" width="224" height="34" rx="8" fill="#EFEFEF" stroke="#111827" stroke-width="1.4"/>
+  <text x="194.0" y="497.4" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#111827">Add &amp; LayerNorm</text>
+</g>
+  <g>
+  <line x1="194.0" y1="536.0" x2="194.0" y2="513.0" stroke="#111827" stroke-width="1.35" marker-end="url(#arrBlk)"/>
+</g>
+  <g>
+  <rect x="82" y="538" width="224" height="54" rx="10" fill="#F9C89B" stroke="#111827" stroke-width="1.4"/>
+  <text x="194.0" y="562.2" text-anchor="middle" class="ui" font-size="13.5" font-weight="700" fill="#111827">Multi-Head Self-Attn</text>
+<text x="194.0" y="577.8" text-anchor="middle" class="ui" font-size="10" fill="#374151">Bidirectional (full source view)</text>
+</g>
+
+  <!-- Residual skip 2 (Encoder MHA) -->
+  <g>
+  <path d="M 194.0,610.0 L 64.0,610.0 Q 58.0,610.0 58.0,604.0 L 58.0,499.0 Q 58.0,493.0 64.0,493.0 L 79.0,493.0" fill="none" stroke="#6B7280" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="5,3" marker-end="url(#arrGray)"/>
+</g>
+
+  <!-- Encoder Bottom Inputs (aligned to enc_cx = 194) -->
+  <g>
+  <line x1="194.0" y1="650.0" x2="194.0" y2="595.0" stroke="#111827" stroke-width="1.4" marker-end="url(#arrBlk)"/>
+</g>
+  <g><circle cx="194" cy="666" r="14" fill="#C6DCFA" stroke="#111827" stroke-width="1.4"/><text x="194" y="672" text-anchor="middle" class="ui" font-size="16" fill="#111827">+</text></g>
+  <text x="118" y="670" text-anchor="middle" class="ui" font-size="11.5" font-weight="700" fill="#4B5563">Pos. Enc.</text>
+  <g>
+  <line x1="154.0" y1="666.0" x2="177.0" y2="666.0" stroke="#111827" stroke-width="1.2" marker-end="url(#arrBlk)"/>
+</g>
+
+  <g>
+  <line x1="194.0" y1="698.0" x2="194.0" y2="683.0" stroke="#111827" stroke-width="1.3" marker-end="url(#arrBlk)"/>
+</g>
+  <g><polygon points="120.0,700 268.0,700 286.0,734 102.0,734" fill="#FCE8A6" stroke="#111827" stroke-width="1.4" stroke-linejoin="round"/><text x="194" y="720.4" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#111827">Input Embedding</text></g>
+
+  <g>
+  <rect x="87.0" y="750.0" width="46.0" height="26.0" rx="7" fill="#A8DF96" stroke="#111827" stroke-width="1.25"/>
+  <text x="110.0" y="767.0" text-anchor="middle" class="ui" font-size="11" font-weight="700" fill="#111827">The</text>
+  <rect x="143.0" y="750.0" width="46.0" height="26.0" rx="7" fill="#FCE8A6" stroke="#111827" stroke-width="1.25"/>
+  <text x="166.0" y="767.0" text-anchor="middle" class="ui" font-size="11" font-weight="700" fill="#111827">cat</text>
+  <rect x="199.0" y="750.0" width="46.0" height="26.0" rx="7" fill="#C6DCFA" stroke="#111827" stroke-width="1.25"/>
+  <text x="222.0" y="767.0" text-anchor="middle" class="ui" font-size="11" font-weight="700" fill="#111827">sat</text>
+  <rect x="255.0" y="750.0" width="46.0" height="26.0" rx="7" fill="#EFEFEF" stroke="#111827" stroke-width="1.25"/>
+  <text x="278.0" y="767.0" text-anchor="middle" class="ui" font-size="11" font-weight="700" fill="#111827">eos</text>
+</g>
+  <text x="194" y="796" text-anchor="middle" class="ui" font-size="11.5" fill="#4B5563">Source Sequence (EN)</text>
+
+
+  <!-- ================= CENTER TOWER: DECODER × N + HERO PROBS (cx = 556) ================= -->
+  <!-- Hero Climax Pill (ONLY 1 hero_pill in the whole diagram!) -->
+  <g>
+  <rect x="454" y="92" width="204" height="38" rx="19.0" fill="url(#pillMint)" stroke="#047857" stroke-width="1.3"/>
+  <text x="556.0" y="115.9" text-anchor="middle" class="ui" font-size="14" font-weight="700" fill="#111827">Next Token: &quot;chat&quot;</text>
+</g>
+  <g>
+  <line x1="556.0" y1="144.0" x2="556.0" y2="133.0" stroke="#065F46" stroke-width="1.6" marker-end="url(#arrGreen)"/>
+</g>
+
+  <!-- Floating White Probs Table Card with Crimson Readouts -->
+  <g>
+  <rect x="404" y="146" width="248" height="96.0" rx="13.0" fill="#FFFFFF" stroke="#111827" stroke-width="1.4"/>
+  <text x="688.0" y="150.0" text-anchor="middle" class="ui" font-size="13.5" font-weight="700" fill="#991B1B">Probs</text>
+  <rect x="406.0" y="155.0" width="244.0" height="26.0" rx="4" fill="#FEF5E7" stroke="#991B1B" stroke-width="0.85"/>
+  <text x="482.4" y="171.6" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#991B1B">chat</text>
+  <text x="596.4" y="171.6" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#991B1B">Top-1</text>
+  <text x="688.0" y="171.6" text-anchor="middle" class="ui" font-size="14.0" font-weight="700" fill="#991B1B">0.89</text>
+  <text x="482.4" y="197.6" text-anchor="middle" class="ui" font-size="12.5" font-weight="400" fill="#111827">félin</text>
+  <text x="596.4" y="197.6" text-anchor="middle" class="ui" font-size="12.5" font-weight="400" fill="#4B5563">rank-2</text>
+  <text x="688.0" y="197.6" text-anchor="middle" class="ui" font-size="14.0" font-weight="400" fill="#111827">0.07</text>
+  <text x="482.4" y="223.6" text-anchor="middle" class="ui" font-size="12.5" font-weight="400" fill="#111827">animal</text>
+  <text x="596.4" y="223.6" text-anchor="middle" class="ui" font-size="12.5" font-weight="400" fill="#4B5563">rank-3</text>
+  <text x="688.0" y="223.6" text-anchor="middle" class="ui" font-size="14.0" font-weight="400" fill="#111827">0.03</text>
+</g>
+
+  <polygon points="556,244 566.0,253 561.0,253 561.0,266 551.0,266 551.0,253 546.0,253" fill="#64748B" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+  <g><polygon points="487.0,268 625.0,268 645.0,304 467.0,304" fill="#A799CE" stroke="#111827" stroke-width="1.4" stroke-linejoin="round"/><text x="556" y="289.6" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#111827">Linear + Softmax</text></g>
+  <polygon points="556,308 566.0,317 561.0,317 561.0,330 551.0,330 551.0,317 546.0,317" fill="#64748B" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+
+  <!-- Pure White Decoder Card -->
+  <g>
+  <rect x="396" y="334" width="340" height="294" rx="14" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+</g>
+  <g><circle cx="424" cy="360" r="13" fill="#9AD5C5" stroke="#111827" stroke-width="1.4"/><text x="424" y="364.3" text-anchor="middle" class="ui" font-size="12" font-weight="700" fill="#064E3B">D</text></g>
+  <text x="448" y="365" class="ui" font-size="14.5" font-weight="700" fill="#111827">Decoder Stack  <tspan font-size="12" fill="#4B5563">× N</tspan></text>
+
+  <!-- Decoder internals (centered on dec_cx = 556) -->
+  <g>
+  <rect x="434" y="382" width="244" height="32" rx="8" fill="#EFEFEF" stroke="#111827" stroke-width="1.4"/>
+  <text x="556.0" y="402.2" text-anchor="middle" class="ui" font-size="12" font-weight="700" fill="#111827">Add &amp; LayerNorm</text>
+</g>
+  <g>
+  <line x1="556.0" y1="424.0" x2="556.0" y2="417.0" stroke="#111827" stroke-width="1.3" marker-end="url(#arrBlk)"/>
+</g>
+  <g>
+  <rect x="434" y="426" width="244" height="38" rx="8" fill="#C6DCFA" stroke="#111827" stroke-width="1.4"/>
+  <text x="556.0" y="449.4" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#111827">Position-wise FFN</text>
+</g>
+  <g>
+  <line x1="556.0" y1="474.0" x2="556.0" y2="467.0" stroke="#111827" stroke-width="1.3" marker-end="url(#arrBlk)"/>
+</g>
+
+  <g>
+  <rect x="434" y="476" width="244" height="46" rx="9" fill="#9AD5C5" stroke="#111827" stroke-width="1.4"/>
+  <text x="556.0" y="496.3" text-anchor="middle" class="ui" font-size="13" font-weight="700" fill="#111827">Cross-Attention</text>
+<text x="556.0" y="511.3" text-anchor="middle" class="ui" font-size="9.5" fill="#374151">Q from Decoder · K, V from Encoder</text>
+</g>
+  <g>
+  <line x1="556.0" y1="534.0" x2="556.0" y2="525.0" stroke="#111827" stroke-width="1.3" marker-end="url(#arrBlk)"/>
+</g>
+  <g>
+  <rect x="434" y="536" width="244" height="28" rx="7" fill="#EFEFEF" stroke="#111827" stroke-width="1.4"/>
+  <text x="556.0" y="554.0" text-anchor="middle" class="ui" font-size="11.5" font-weight="700" fill="#111827">Add &amp; LayerNorm</text>
+</g>
+  <g>
+  <line x1="556.0" y1="574.0" x2="556.0" y2="567.0" stroke="#111827" stroke-width="1.3" marker-end="url(#arrBlk)"/>
+</g>
+
+  <g>
+  <rect x="434" y="576" width="244" height="38" rx="9" fill="url(#hatchYellowSoft)" stroke="#991B1B" stroke-width="1.3" stroke-dasharray="4,2"/>
+  <rect x="440.0" y="581.0" width="232.0" height="28.0" rx="6" fill="#FFFFFF" fill-opacity="0.78"/>
+  <text x="556.0" y="592.1" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#991B1B">Masked Self-Attention</text>
+<text x="556.0" y="607.1" text-anchor="middle" class="ui" font-size="9.5" fill="#4B5563">Causal lower-triangular mask</text>
+</g>
+
+  <!-- Residual skip indicators on right gutter inside Decoder -->
+  <g>
+  <path d="M 678.0,595.0 L 697.0,595.0 Q 702.0,595.0 702.0,590.0 L 702.0,555.0 Q 702.0,550.0 697.0,550.0 L 681.0,550.0" fill="none" stroke="#6B7280" stroke-width="1.15" stroke-linejoin="round" stroke-dasharray="5,3" marker-end="url(#arrGray)"/>
+</g>
+  <g>
+  <path d="M 678.0,499.0 L 697.0,499.0 Q 702.0,499.0 702.0,494.0 L 702.0,403.0 Q 702.0,398.0 697.0,398.0 L 681.0,398.0" fill="none" stroke="#6B7280" stroke-width="1.15" stroke-linejoin="round" stroke-dasharray="5,3" marker-end="url(#arrGray)"/>
+</g>
+
+  <!-- Cross-Attention K, V Bridge (drawn AFTER white_card so it visibly lands on Cross-Attention!) -->
+  <g>
+  <path d="M 252.0,218.0 L 354.0,218.0 Q 364.0,218.0 364.0,228.0 L 364.0,489.0 Q 364.0,499.0 374.0,499.0 L 431.0,499.0" fill="none" stroke="#065F46" stroke-width="2.0" stroke-linejoin="round" marker-end="url(#arrGreen)"/>
+<g>
+  <rect x="347.6" y="343.2" width="32.9" height="17.5" rx="5" fill="#FFFFFF" stroke="#065F46" stroke-width="1.0"/>
+  <text x="364.0" y="355.7" text-anchor="middle" class="ui" font-size="10.5" font-weight="700" fill="#065F46">K, V</text>
+</g>
+</g>
+
+  <!-- Decoder Bottom Inputs (aligned to dec_cx = 556) -->
+  <g>
+  <line x1="556.0" y1="650.0" x2="556.0" y2="617.0" stroke="#111827" stroke-width="1.4" marker-end="url(#arrBlk)"/>
+</g>
+  <g><circle cx="556" cy="666" r="14" fill="#C6DCFA" stroke="#111827" stroke-width="1.4"/><text x="556" y="672" text-anchor="middle" class="ui" font-size="16" fill="#111827">+</text></g>
+  <text x="634" y="670" text-anchor="middle" class="ui" font-size="11.5" font-weight="700" fill="#4B5563">Pos. Enc.</text>
+  <g>
+  <line x1="596.0" y1="666.0" x2="573.0" y2="666.0" stroke="#111827" stroke-width="1.2" marker-end="url(#arrBlk)"/>
+</g>
+
+  <g>
+  <line x1="556.0" y1="698.0" x2="556.0" y2="683.0" stroke="#111827" stroke-width="1.3" marker-end="url(#arrBlk)"/>
+</g>
+  <g><polygon points="480.0,700 632.0,700 650.0,734 462.0,734" fill="#FCE8A6" stroke="#111827" stroke-width="1.4" stroke-linejoin="round"/><text x="556" y="720.4" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#111827">Output Embedding</text></g>
+
+  <g>
+  <rect x="449.0" y="750.0" width="46.0" height="26.0" rx="7" fill="#EFEFEF" stroke="#111827" stroke-width="1.25"/>
+  <text x="472.0" y="767.0" text-anchor="middle" class="ui" font-size="11" font-weight="700" fill="#111827">bos</text>
+  <rect x="505.0" y="750.0" width="46.0" height="26.0" rx="7" fill="#C6DCFA" stroke="#111827" stroke-width="1.25"/>
+  <text x="528.0" y="767.0" text-anchor="middle" class="ui" font-size="11" font-weight="700" fill="#111827">Le</text>
+  <rect x="561.0" y="750.0" width="46.0" height="26.0" rx="7" fill="url(#True)" stroke="#111827" stroke-width="1.8"/>
+  <text x="584.0" y="767.0" text-anchor="middle" class="ui" font-size="11" font-weight="700" fill="#991B1B">?</text>
+  <rect x="617.0" y="750.0" width="46.0" height="26.0" rx="7" fill="#F3F4F6" stroke="#111827" stroke-width="1.25"/>
+  <text x="640.0" y="767.0" text-anchor="middle" class="ui" font-size="11" font-weight="700" fill="#9CA3AF">pad</text>
+</g>
+  <text x="556" y="796" text-anchor="middle" class="ui" font-size="11.5" fill="#4B5563">Shifted Target Prefix (FR)</text>
+
+
+  <!-- ================= ZOOM CONE: DECODER RIGHT BORDER -> MICRO-ANATOMY ================= -->
+  <g>
+  <line x1="736" y1="476" x2="784" y2="100" stroke="#4C1D95" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arrPurp)"/>
+  <line x1="736" y1="614" x2="784" y2="792" stroke="#4C1D95" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arrPurp)"/>
+</g>
+
+
+  <!-- ================= RIGHT PANEL: ATTENTION & CAUSAL MASK ANATOMY ================= -->
+  <g>
+  <rect x="788" y="92" width="418" height="704" rx="14" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+</g>
+  <g><circle cx="816" cy="120" r="13" fill="#F9C89B" stroke="#111827" stroke-width="1.4"/><text x="816" y="124.3" text-anchor="middle" class="ui" font-size="12" font-weight="700" fill="#7C2D12">★</text></g>
+  <text x="840" y="125" class="ui" font-size="15" font-weight="700" fill="#111827">Multi-Head &amp; Causal Mask Anatomy</text>
+
+  <!-- Sub-block 1: Multi-Head Parallel Subspaces -> Blended Vector -->
+  <text x="997" y="154" text-anchor="middle" class="ui" font-size="12" font-weight="700" fill="#4B5563">Parallel Representation Subspaces (h = 8 heads)</text>
+
+  <g>
+  <polygon points="857.0,174.0 864.0,168.0 959.2,168.0 952.2,174.0" fill="#b8e2d6" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+  <rect x="857.0" y="174.0" width="95.2" height="22.0" fill="#9AD5C5" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+  <text x="904.6" y="188.6" text-anchor="middle" class="ui" font-size="10" font-weight="700" fill="#111827">Syntax</text>
+  <polygon points="952.2,174.0 959.2,168.0 1062.6,168.0 1055.6,174.0" fill="#fbd8b9" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+  <rect x="952.2" y="174.0" width="103.4" height="22.0" fill="#F9C89B" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+  <text x="1003.9" y="188.6" text-anchor="middle" class="ui" font-size="10" font-weight="700" fill="#111827">Coref</text>
+  <polygon points="1055.6,174.0 1062.6,168.0 1136.0,168.0 1129.0,174.0" fill="#d7e6fc" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+  <rect x="1055.6" y="174.0" width="73.4" height="22.0" fill="#C6DCFA" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+  <polygon points="1129.0,174.0 1136.0,168.0 1136.0,190.0 1129.0,196.0" fill="#a6b9d2" stroke="#111827" stroke-width="1.2" stroke-linejoin="round"/>
+  <text x="1092.3" y="188.6" text-anchor="middle" class="ui" font-size="10" font-weight="700" fill="#111827">Context</text>
+</g>
+  <g>
+  <line x1="997.0" y1="224.0" x2="997.0" y2="201.0" stroke="#111827" stroke-width="1.35" marker-end="url(#arrBlk)"/>
+</g>
+
+  <g><polygon points="936.0,226 1058.0,226 1081.0,260 913.0,260" fill="#FCE8A6" stroke="#111827" stroke-width="1.4" stroke-linejoin="round"/><text x="997" y="246.4" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#111827">Output Proj  W<tspan baseline-shift="super" font-size="9">O</tspan></text></g>
+  <g>
+  <line x1="997.0" y1="278.0" x2="997.0" y2="263.0" stroke="#111827" stroke-width="1.3" marker-end="url(#arrBlk)"/>
+</g>
+
+  <g>
+  <rect x="911" y="280" width="172" height="28" rx="7" fill="#EFEFEF" stroke="#111827" stroke-width="1.4"/>
+  <text x="997.0" y="298.0" text-anchor="middle" class="ui" font-size="11.5" font-weight="700" fill="#111827">Concat (head<tspan baseline-shift="sub" font-size="8.5">1</tspan> … head<tspan baseline-shift="sub" font-size="8.5">h</tspan>)</text>
+</g>
+
+  <g>
+  <line x1="865.0" y1="326.0" x2="945.0" y2="310.0" stroke="#111827" stroke-width="1.2" marker-end="url(#arrBlk)"/>
+</g>
+  <g>
+  <line x1="997.0" y1="326.0" x2="997.0" y2="310.0" stroke="#111827" stroke-width="1.2" marker-end="url(#arrBlk)"/>
+</g>
+  <g>
+  <line x1="1129.0" y1="326.0" x2="1049.0" y2="310.0" stroke="#111827" stroke-width="1.2" marker-end="url(#arrBlk)"/>
+</g>
+
+  <g>
+  <rect x="817" y="328" width="96" height="34" rx="8" fill="#9AD5C5" stroke="#111827" stroke-width="1.4"/>
+  <text x="865.0" y="342.0" text-anchor="middle" class="ui" font-size="11.5" font-weight="700" fill="#111827">Head 1</text>
+<text x="865.0" y="356.4" text-anchor="middle" class="ui" font-size="9" fill="#374151">Local syntax</text>
+</g>
+  <g>
+  <rect x="949" y="328" width="96" height="34" rx="8" fill="#F9C89B" stroke="#111827" stroke-width="1.4"/>
+  <text x="997.0" y="342.0" text-anchor="middle" class="ui" font-size="11.5" font-weight="700" fill="#111827">Head 2</text>
+<text x="997.0" y="356.4" text-anchor="middle" class="ui" font-size="9" fill="#374151">Coreference</text>
+</g>
+  <g>
+  <rect x="1081" y="328" width="96" height="34" rx="8" fill="#C6DCFA" stroke="#111827" stroke-width="1.4"/>
+  <text x="1129.0" y="342.0" text-anchor="middle" class="ui" font-size="11.5" font-weight="700" fill="#111827">Head h</text>
+<text x="1129.0" y="356.4" text-anchor="middle" class="ui" font-size="9" fill="#374151">Long-range</text>
+</g>
+
+  <!-- Soft divider inside right panel -->
+  <line x1="812" y1="384" x2="1182" y2="384" stroke="#D1D5DB" stroke-width="1.2" stroke-dasharray="5,4"/>
+
+  <!-- Sub-block 2: Scaled Dot-Product Circuit (Left) + Causal Mask Heatmap (Right) -->
+  <text x="997" y="408" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#111827">Single-Head Circuit &amp; Causal Mask Matrix</text>
+
+  <!-- Left micro-circuit -->
+  <g>
+  <rect x="816" y="430" width="112" height="32" rx="8" fill="#9AD5C5" stroke="#111827" stroke-width="1.4"/>
+  <text x="872.0" y="450.2" text-anchor="middle" class="ui" font-size="12" font-weight="700" fill="#111827">MatMul (· V)</text>
+</g>
+  <g>
+  <line x1="872.0" y1="480.0" x2="872.0" y2="465.0" stroke="#111827" stroke-width="1.3" marker-end="url(#arrBlk)"/>
+</g>
+  <g><circle cx="872" cy="496" r="14" fill="#C6DCFA" stroke="#111827" stroke-width="1.4"/><text x="872" y="502" text-anchor="middle" class="math" font-size="16" fill="#111827">σ</text></g>
+  <text x="850" y="500" text-anchor="end" class="ui" font-size="10.5" font-weight="700" fill="#4B5563">Softmax</text>
+
+  <g>
+  <line x1="872.0" y1="534.0" x2="872.0" y2="513.0" stroke="#111827" stroke-width="1.3" marker-end="url(#arrBlk)"/>
+</g>
+  <g>
+  <rect x="812" y="536" width="108" height="30" rx="7" fill="url(#hatchYellowSoft)" stroke="#991B1B" stroke-width="1.3" stroke-dasharray="4,2"/>
+  <rect x="818.0" y="540.2" width="96.0" height="21.6" rx="4" fill="#FFFFFF" fill-opacity="0.78"/>
+  <text x="866.0" y="555.0" text-anchor="middle" class="ui" font-size="11.5" font-weight="700" fill="#991B1B">+ Mask M</text>
+</g>
+
+  <g>
+  <line x1="872.0" y1="588.0" x2="872.0" y2="569.0" stroke="#111827" stroke-width="1.3" marker-end="url(#arrBlk)"/>
+</g>
+  <g>
+  <rect x="812" y="590" width="108" height="32" rx="7" fill="#FCE8A6" stroke="#111827" stroke-width="1.4"/>
+  <text x="866.0" y="610.2" text-anchor="middle" class="ui" font-size="12" font-weight="700" fill="#111827">Q·K<tspan baseline-shift="super" font-size="8.5">⊤</tspan> / √d<tspan baseline-shift="sub" font-size="8.5">k</tspan></text>
+</g>
+
+  <!-- Q, K, V inputs -->
+  <g>
+  <rect x="808" y="650" width="44" height="28" rx="7" fill="#F9C89B" stroke="#111827" stroke-width="1.4"/>
+  <text x="830.0" y="668.4" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#111827">Q</text>
+</g>
+  <g>
+  <rect x="864" y="650" width="44" height="28" rx="7" fill="#C6DCFA" stroke="#111827" stroke-width="1.4"/>
+  <text x="886.0" y="668.4" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#111827">K</text>
+</g>
+  <g>
+  <rect x="926" y="650" width="44" height="28" rx="7" fill="#A8DF96" stroke="#111827" stroke-width="1.4"/>
+  <text x="948.0" y="668.4" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#111827">V</text>
+</g>
+
+  <g>
+  <path d="M 830.0,650.0 L 830.0,640.0 Q 830.0,636.0 834.0,636.0 L 848.0,636.0 Q 852.0,636.0 852.0,632.0 L 852.0,624.0" fill="none" stroke="#111827" stroke-width="1.25" stroke-linejoin="round" marker-end="url(#arrBlk)"/>
+</g>
+  <g>
+  <path d="M 886.0,650.0 L 886.0,639.0 Q 886.0,636.0 883.0,636.0 L 883.0,636.0 Q 880.0,636.0 880.0,633.0 L 880.0,624.0" fill="none" stroke="#111827" stroke-width="1.25" stroke-linejoin="round" marker-end="url(#arrBlk)"/>
+</g>
+  <g>
+  <path d="M 948.0,650.0 L 948.0,452.0 Q 948.0,446.0 942.0,446.0 L 931.0,446.0" fill="none" stroke="#065F46" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrGreen)"/>
+</g>
+
+  <!-- Right Hero Micro-Artifact: 4x4 Causal Mask Heatmap -->
+  <text x="1086" y="440" text-anchor="middle" class="ui" font-size="11.5" font-weight="700" fill="#991B1B">Causal Attention Weights</text>
+  <g transform="translate(1006.0,466.0)">
+  <text x="19.0" y="-7" text-anchor="middle" class="ui" font-size="10" font-weight="600" fill="#374151">bos</text>
+  <text x="57.0" y="-7" text-anchor="middle" class="ui" font-size="10" font-weight="600" fill="#374151">Le</text>
+  <text x="95.0" y="-7" text-anchor="middle" class="ui" font-size="10" font-weight="600" fill="#374151">chat</text>
+  <text x="133.0" y="-7" text-anchor="middle" class="ui" font-size="10" font-weight="600" fill="#374151">dort</text>
+  <text x="-8" y="22.5" text-anchor="end" class="ui" font-size="10" font-weight="600" fill="#374151">bos</text>
+  <text x="-8" y="60.5" text-anchor="end" class="ui" font-size="10" font-weight="600" fill="#374151">Le</text>
+  <text x="-8" y="98.5" text-anchor="end" class="ui" font-size="10" font-weight="700" fill="#991B1B">chat</text>
+  <text x="-8" y="136.5" text-anchor="end" class="ui" font-size="10" font-weight="600" fill="#374151">dort</text>
+  <rect x="0.00" y="0.00" width="38.00" height="38.00" fill="#d83428" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="19.0" y="22.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">1.00</text>
+  <rect x="38.00" y="0.00" width="38.00" height="38.00" fill="#183462" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="57.0" y="22.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">0.00</text>
+  <rect x="76.00" y="0.00" width="38.00" height="38.00" fill="#183462" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="95.0" y="22.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">0.00</text>
+  <rect x="114.00" y="0.00" width="38.00" height="38.00" fill="#183462" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="133.0" y="22.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">0.00</text>
+  <rect x="0.00" y="38.00" width="38.00" height="38.00" fill="#339993" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="19.0" y="60.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">0.34</text>
+  <rect x="38.00" y="38.00" width="38.00" height="38.00" fill="#b2c656" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="57.0" y="60.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#111827">0.66</text>
+  <rect x="76.00" y="38.00" width="38.00" height="38.00" fill="#183462" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="95.0" y="60.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">0.00</text>
+  <rect x="114.00" y="38.00" width="38.00" height="38.00" fill="#183462" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="133.0" y="60.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">0.00</text>
+  <rect x="0.00" y="76.00" width="38.00" height="38.00" fill="#1b5a7c" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="19.0" y="98.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">0.12</text>
+  <rect x="38.00" y="76.00" width="38.00" height="38.00" fill="#3a9e90" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="57.0" y="98.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">0.36</text>
+  <rect x="76.00" y="76.00" width="38.00" height="38.00" fill="#72c173" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="95.0" y="98.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#111827">0.52</text>
+  <rect x="114.00" y="76.00" width="38.00" height="38.00" fill="#183462" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="133.0" y="98.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">0.00</text>
+  <rect x="0.00" y="114.00" width="38.00" height="38.00" fill="#1a4d73" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="19.0" y="136.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">0.08</text>
+  <rect x="38.00" y="114.00" width="38.00" height="38.00" fill="#1b6080" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="57.0" y="136.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">0.14</text>
+  <rect x="76.00" y="114.00" width="38.00" height="38.00" fill="#80ca6c" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="95.0" y="136.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#111827">0.56</text>
+  <rect x="114.00" y="114.00" width="38.00" height="38.00" fill="#1d7991" stroke="#FFFFFF" stroke-width="0.7"/>
+  <text x="133.0" y="136.2" text-anchor="middle" class="ui" font-size="8.8" font-weight="700" fill="#FFFFFF">0.22</text>
+  <rect x="0" y="0" width="152.00" height="152.00" fill="none" stroke="#111827" stroke-width="1.35"/>
+  <rect x="-1.5" y="75.00" width="155.00" height="40.00" rx="2.5" fill="none" stroke="#991B1B" stroke-width="2.2"/>
+</g>
+
+  <!-- Link from Mask M -> Heatmap -->
+  <g>
+  <line x1="920.0" y1="551.0" x2="976.0" y2="551.0" stroke="#991B1B" stroke-width="1.35" stroke-dasharray="5,3" marker-end="url(#arrRed)"/>
+</g>
+
+  <!-- Compact Scholarly Callout at Bottom of Right Card -->
+  <rect x="810" y="706" width="374" height="68" rx="10" fill="#FEF5E7" stroke="#111827" stroke-width="1.2"/>
+  <text x="997" y="729" text-anchor="middle" class="ui" font-size="12.5" font-weight="700" fill="#991B1B">Why Two Attention Types?</text>
+  <text x="997" y="749" text-anchor="middle" class="ui" font-size="11" fill="#374151">Encoder sees all source tokens in O(1) parallel hops;</text>
+  <text x="997" y="765" text-anchor="middle" class="ui" font-size="11" fill="#374151">Decoder masks upper triangle (−∞) to prevent peeking ahead.</text>
+</svg>
