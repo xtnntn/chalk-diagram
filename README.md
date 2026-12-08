@@ -1,103 +1,132 @@
 # chalk-diagram
 
-> **Hand-Crafted Pastel Technical Diagram Kit & Agent Skill** — distill codebases, technical documents, or process descriptions into original, airy PowerPoint/Visio-style diagrams rendered from native vector SVG → lossless PDF & high-DPI PNG via `rsvg-convert`.
+English | [简体中文](README.zh-CN.md)
 
-> **Core Philosophy — Visual Language Is Invariant; Composition Is Invented Fresh.**
-> Lock the pastel visual grammar (pure white canvas, crisp dark ink frame & strokes, low-saturation flat pastel palette, rounded Latin+CJK typography, generous whitespace), while deriving topology, direction, aspect ratio, and visual metaphors directly from each subject's intrinsic structure.
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-111827)](https://agentskills.io/specification)
+[![Python](https://img.shields.io/badge/Python-stdlib%20only-2563eb)](#quickstart)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+Turn your codebase, paper, or system idea into crisp, hand-crafted pastel diagrams — compiled straight to editable **SVG**, lossless **PDF** (for LaTeX papers), and high-DPI **PNG** (for READMEs & slides).
+
+![Transformer Architecture rendered with chalk-diagram](examples/example_transformer_architecture.png)
+
+```bash
+# Install as an Agent Skill (works with any Agent Skills-compatible client)
+npx skills add xtnntn/chalk-diagram -g
+```
 
 ---
 
-## Visual Gallery (Cohesive Style Across Distinct Topologies)
+## More Examples — Same Clean Look, Different Layouts
 
-> Note for Agent users: `examples/` is a human-facing visual showcase — not a fixed template menu. When invoked as a skill, `chalk-diagram` invents layout topology fresh for each subject using the domain-agnostic primitives in `chalk_diagram/` and guidance in `references/`.
+`chalk-diagram` is **not** a rigid template pack. Your AI agent reads your project or description, picks the layout that fits the idea best, and draws it in the same airy pastel style.
 
-### 1. Horizontal Multi-Stage Pipeline (`examples/example_workflow_pipeline.py`)
+### Agent & Software Workflow
 ![Horizontal Workflow Pipeline Example](examples/example_workflow_pipeline.png)
 
-### 2. Dual-Tower Neural Architecture + Zoom Inset (`examples/example_transformer_architecture.py`)
-![Transformer Architecture Example](examples/example_transformer_architecture.png)
-
-### 3. Hybrid Retrieval Architecture & Trade-offs (`examples/example_rag_comparison.py`)
+### System Architecture & Trade-off Comparison
 ![RAG Architecture & Comparison Example](examples/example_rag_comparison.png)
 
 ---
 
-## Visual Design Grammar (`design_tokens.json`)
+## Why `chalk-diagram`?
 
-Use **3–5 pastel hues per diagram** and bind each hue consistently to one semantic axis of your subject (plane, actor, lifecycle state, or abstraction tier):
+AI models understand complex architectures well, yet the diagrams they generate often look like cluttered flowcharts or dark corporate dashboards that don't belong in a paper or flagship README.
 
-| Visual Token | Hex | Domain-Agnostic Role |
-|---|---|---|
-| Primary Ink & Outlines | `#111827` (`1.2–1.6px`) | Crisp borders for shapes, connectors, and the outer canvas frame |
-| Soft Dashed Zone | `#9CA3AF` (`6,4`) | Logical grouping regions (`zone`) |
-| Butter Yellow | `#FCE8A6` | Primary inputs, entry points, focal specs or concepts |
-| Sky Blue | `#C6DCFA` | Active runtime, execution engines, data stores, technical processing |
-| Soft Mint / Sage | `#9AD5C5` / `#A8DF96` | Verified outputs, healthy/converged states, target outcomes |
-| Soft Lavender | `#A799CE` | Control, orchestration, routing, policy/gate layers, static schemas |
-| Soft Peach | `#F9C89B` | High-attention operators, active transforms, bottlenecks, alternatives |
-| Warm Gray | `#EFEFEF` | Neutral infrastructure, structural glue, secondary context |
-| Warm Cream + Crimson | `#FEF5E7` + `#991B1B` | Callouts, key insights, warnings, exclusions, retry/error paths |
-| Diagonal Hatch | `hatch_box(...)` | Masked, optional, external/untrusted, or deprecated items (auto white scrim) |
-| Boundary / Zoom Accent | `#4C1D95` (`7,5` / `6,4`) | Control/data plane seams (`boundary_line`) or dual-scale zoom cones (`zoom_cone`) |
-
-**Typography**
-- Labels (`.ui`): `"Comic Sans MS", "Chalkboard SE", "Arial Rounded MT Bold", "Hiragino Maru Gothic ProN", "PingFang SC", "Noto Sans CJK SC", sans-serif`
-- Math (`.math` / `.math-rm`): `"STIXGeneral", "Times New Roman", Georgia, serif` with SVG `<tspan baseline-shift="sub|super">` subscripts/superscripts (never raw ASCII underscores).
-
----
-
-## Universal Primitives (`chalk_diagram`)
-
-- **Visual-Craft & Data Artifacts ("Show, Don't Tell")**: `white_card`, `hero_pill`, `matrix_heatmap`, `blended_vector`, `token_strip`, `bar_chart_card`, `data_table_card`, `step_badge`, `math_text`
-- **Layout-Agnostic Shapes**: `node_box`, `hatch_box`, `circle_node`, `cylinder`, `doc_card`, `diamond`, `pill`, `header_card`, `layer_band`, `zone`, `callout`, `title_bar`
-- **Connectors & Boundaries**: `block_arrow`, `arrow`, `curved_arrow`, `ortho_arrow`, `edge_label`, `boundary_line`, `zoom_cone`
-- **Optional Domain Motifs** (`chalk_diagram.motifs`, re-exported for convenience): `speech_bubble`, `cube_row`, `trapezoid`, `circle_op`, `mini_grid`, `circle_badge`, `stage_pill`, `isolation_wall`
+- **Looks hand-drawn, not AI-generated**: pure white card interiors, crisp dark outlines, soft pastel accents, and rounded Latin + CJK typography — styled like carefully crafted PowerPoint / Visio paper figures.
+- **Shows real structure instead of walls of text**: includes heatmaps, 3D feature vectors, ranked probability tables, token strips, and clean callouts out of the box.
+- **Ready for papers & GitHub**: every run produces an editable `.svg`, a lossless vector `.pdf` for LaTeX, and a razor-sharp high-DPI `.png`.
+- **Zero Python dependencies**: pure Python standard library + `rsvg-convert`.
 
 ---
 
 ## Quickstart
 
-### Prerequisites
-- Python 3.9+ (standard library only — zero Python package dependencies)
-- `librsvg` (`rsvg-convert`) for native vector PDF + high-DPI PNG compilation:
-  ```bash
-  brew install librsvg                  # macOS
-  # or: sudo apt install librsvg2-bin   # Ubuntu/Debian
-  ```
-
-### Run Showcase Examples
+### 1. Install `rsvg-convert` (once)
 ```bash
-python3 examples/example_workflow_pipeline.py
+brew install librsvg                  # macOS
+# or: sudo apt install librsvg2-bin   # Ubuntu / Debian
+```
+
+### 2. Install as an Agent Skill
+```bash
+# Global install
+npx skills add xtnntn/chalk-diagram -g
+
+# Or project-only install
+npx skills add xtnntn/chalk-diagram
+```
+
+Then just ask your agent naturally:
+- *"Read this repository and draw an architecture diagram with `chalk-diagram`."*
+- *"Use `chalk-diagram` to draw a clear diagram explaining how self-attention works."*
+
+### 3. Or Run the Examples Locally
+```bash
 python3 examples/example_transformer_architecture.py
+python3 examples/example_workflow_pipeline.py
 python3 examples/example_rag_comparison.py
 ```
-Each script outputs `.svg` (editable native vector source), `.pdf` (lossless vector PDF for LaTeX/papers), and `.png` (high-DPI crisp image for READMEs/slides).
-
-### Use as an Agent Skill
-Install with the open `skills` CLI:
-```bash
-npx skills add xtnntn/chalk-diagram -g
-```
-Or clone/symlink into your agent's skills directory (e.g., `~/.agents/skills/chalk-diagram`).
 
 ---
+
+## How It Works Under the Hood
+
+Rather than being a single prompt, `chalk-diagram` combines four layers so models produce consistent, publication-grade visuals without falling into repetitive templates:
+
+1. **4-Step Agent Workflow (`SKILL.md` + `references/`)**: guides the agent to distill the codebase or prose first, choose a natural layout (cycle, hub-and-spoke, layered stack, split-plane, pipeline, branch, matrix, or macro+zoom), draw with native SVG, and visually inspect the rendered PNG before finishing.
+2. **Design Tokens (`design_tokens.json`)**: locks the visual rules — white interiors, `#111827` ink strokes, 3–5 pastel hues per figure, Latin + CJK rounded fonts, and `STIXGeneral` math typography.
+3. **Python SVG Component Library (`chalk_diagram/`)**: ~50 ready-to-use vector primitives with zero third-party Python dependencies.
+4. **Native Vector Compiler (`rsvg-convert`)**: compiles SVG directly to crisp vector PDF and high-DPI PNG.
+
+<details>
+<summary><strong>Palette & Python Component Reference</strong></summary>
+
+### Pastel Palette (`design_tokens.json`)
+
+| Role | Hex | Typical Use |
+|---|---|---|
+| Ink & Outlines | `#111827` | Crisp borders, arrows, outer canvas frame |
+| Dashed Zone | `#9CA3AF` | Subtle grouping regions (`zone`) |
+| Butter Yellow | `#FCE8A6` | Inputs, entry points, focal specs |
+| Sky Blue | `#C6DCFA` | Engines, runtimes, data stores |
+| Soft Mint / Sage | `#9AD5C5` / `#A8DF96` | Clean outputs, healthy states, main paths |
+| Soft Lavender | `#A799CE` | Control, routing, orchestration, gates |
+| Soft Peach | `#F9C89B` | Active transforms, bottlenecks, key operators |
+| Warm Gray | `#EFEFEF` | Neutral containers, glue layers |
+| Cream + Crimson | `#FEF5E7` + `#991B1B` | Key callouts, winning rows, warnings, exclusions |
+| Purple Accent | `#4C1D95` | Plane boundaries (`boundary_line`) & zoom cones (`zoom_cone`) |
+
+### Python Components (`chalk_diagram`)
+- **Data & Focal Artifacts**: `white_card`, `hero_pill`, `matrix_heatmap`, `blended_vector`, `token_strip`, `bar_chart_card`, `data_table_card`, `step_badge`, `math_text`
+- **General Shapes**: `node_box`, `hatch_box`, `circle_node`, `cylinder`, `doc_card`, `diamond`, `pill`, `header_card`, `layer_band`, `zone`, `callout`, `title_bar`
+- **Connectors & Boundaries**: `block_arrow`, `arrow`, `curved_arrow`, `ortho_arrow`, `edge_label`, `boundary_line`, `zoom_cone`
+- **Optional Specialized Shapes** (`chalk_diagram.motifs`): `speech_bubble`, `cube_row`, `trapezoid`, `circle_op`, `mini_grid`, `circle_badge`, `stage_pill`, `isolation_wall`
+
+</details>
 
 ## Repository Structure
 
 ```text
 chalk-diagram/
 ├── README.md
-├── SKILL.md                             # 4-phase workflow, aesthetic invariants & anti-anchoring rules
-├── design_tokens.json                   # Single source of truth for palette, strokes, typography & ratios
+├── README.zh-CN.md
+├── LICENSE
+├── SKILL.md                             # Agent skill workflow & visual quality rules
+├── design_tokens.json                   # Palette, strokes, typography & spacing rules
 ├── references/
-│   ├── composition_guide.md             # Sensemaking (codebase/prose) & 8 structural topology blueprints
-│   └── primitives_reference.md          # Compact API reference for universal shapes & connectors
+│   ├── composition_guide.md             # Distillation tips & layout patterns
+│   └── primitives_reference.md          # Compact Python API reference
 ├── chalk_diagram/
 │   ├── __init__.py
-│   ├── primitives.py                    # Core tokens, layout-agnostic shapes, connectors & rsvg renderer
-│   └── motifs.py                        # Optional domain-specific shapes (ML tensors, speech bubbles, etc.)
+│   ├── primitives.py                    # Core shapes, data visuals, connectors & renderer
+│   └── motifs.py                        # Optional domain shapes (tensors, speech bubbles, etc.)
 └── examples/
-    ├── example_workflow_pipeline.{py,svg,pdf,png}
     ├── example_transformer_architecture.{py,svg,pdf,png}
+    ├── example_workflow_pipeline.{py,svg,pdf,png}
     └── example_rag_comparison.{py,svg,pdf,png}
 ```
+
+## License
+
+[MIT](LICENSE)
